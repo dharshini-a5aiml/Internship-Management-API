@@ -1,0 +1,31 @@
+
+[
+  {
+    "id": 1,
+    "title": "Frontend Developer Intern",
+    "company": "ABC Technologies",
+    "domain": "Web Development",
+    "location": "Remote"
+  },
+  {
+    "id": 2,
+    "title": "Python Developer Intern",
+    "company": "Tech Solutions",
+    "domain": "Python",
+    "location": "Chennai"
+  },
+  {
+    "id": 3,
+    "title": "Machine Learning Intern",
+    "company": "AI Innovations",
+    "domain": "Artificial Intelligence",
+    "location": "Remote"
+  },
+  {
+    "id": 4,
+    "title": "Data Analyst Intern",
+    "company": "DataWorks",
+    "domain": "Data Science",
+    "location": "Bangalore"
+  }
+]
