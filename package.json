@@ -1,0 +1,14 @@
+
+{
+  "name": "internship-management-api",
+  "version": "1.0.0",
+  "description": "REST API for managing internship records using Node.js and Express.js",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
